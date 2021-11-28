@@ -24,6 +24,10 @@ Everything you need for a full stratux installation in your airplane.
 - depending on your installation, you additionally need external antennas as well as an external gps receiver, e.g. [reichelt](https://www.reichelt.de/beidou-gps-antenne-sma-3-m-navilock-60554-p160982.html?&trstct=pos_13&nbc=1)
 - small black M2 screws for the 3d printed front, e.g. [amazon](https://www.amazon.de/gp/product/B07RYLM9N2/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 
+## 3D print files
+- OpenScad (if you want to modify something) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/57-front.scad)
+- STL-File (for direct printing) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/57-front.stl)
+
 ## Hints for building
 - First 3D print the front, consisting of 2 parts. Install the display from the back in the inner part with small screws 2x4 mm
 - Install and weld cable to the 3 micro-switches in the front.
