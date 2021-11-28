@@ -37,7 +37,7 @@ Everything you need for a full stratux installation in your airplane.
   - part 1 "main": cut 3x64mm x 150mm from aluminum 0.5 mm. Bend 2 times at 64mm.
   - part 2 "top cover":  (65+7+7)mm x 150. Bend so that the inner dimension is 65 mm.
   - part 3 "backside": (64x64)mm + sides a 7mm x 64 mm. Use aluminum 1 mm thick. 1mm aluminum is preferred here to be able to top the thread into the aluminum.
-- put the case together and drill holes at the front and the backside. Tap 3 mm threading into the front and the back.
+- put the case together and drill holes at the front and the backside. Tap 3 mm threading into the front and the back. Tap 4 mm threading in the front for the fixing screws of the instrument panel.
 
 - Install the T-beam on the left side of the case with 5 mm brass holders. Connect the antenna and gps via a an ipx-sma cable.
 - Install the LM2596 step down converter also on the left with 5 mm brass holders.
