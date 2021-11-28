@@ -45,5 +45,5 @@ Everything you need for a full stratux installation in your airplane.
 Here are some pictures from the building process.
 
 | Building process |  |  |
-| ------------------------------------------ | ----------------------------------------------------- | ---------------------------------------------- | 
+| ------------------------------------------ | ---------------------------------------------------------- | --------------------------------------------------------- | 
 | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/Building%201.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/Building%202.jpg)  | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/Building%203.jpg) | 
