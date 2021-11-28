@@ -11,7 +11,7 @@ Everything you need for a full stratux installation in your airplane.
   - NoElec SDRs [amazon](https://www.amazon.de/gp/product/B01K5K3858/ref=ppx_yo_dt_b_asin_title_o04_s02?ie=UTF8&psc=1) or other suppliers
   - GY 91 sensor (BMP280, MPU 9250), [amazon](https://www.amazon.de/gp/product/B072M7S5NP/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
   - Short USB cable, many types, e.g. [amazon](https://www.amazon.de/gp/product/B00ECJAFLE/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)
-- Step-Down power converter to connect to 12 or 24 v:    LM2596   (lots of suppliers)
+- Step-Down power converter to connect to 12 or 24 v:    LM2596   (lots of suppliers), [ebay](https://www.ebay.de/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313&_nkw=LM2596&_sacat=0)
 - 1.5 inch RGB OLED display [waveshare](https://www.waveshare.com/wiki/1.5inch_RGB_OLED_Module), e.g. supplied by [welectron (https://www.welectron.com/Waveshare-14747-15inch-RGB-OLED-Module)]
 - SD card extender to be able to access the SD from the front, e.g. supplied by [reichelt](https://www.reichelt.de/de/de/raspberry-pi-microsd-verlaengerung-flexibel-15cm-rpi-msd-fl15-p223611.html?PROVID=2788&gclid=EAIaIQobChMIrLqtu_m69AIVV5BoCR174QwlEAQYBCABEgKnVvD_BwE&&r=1)
 - Aluminum sheets 0.5 mm thick for the case and a small part Aluminum sheet 1.0 mm for the back of the case. The case has dimension 64 x 64 x 150 mm (There is no need for aircraft grade aluminum, simple AlMg3 works good and is easier to bend)
@@ -22,7 +22,7 @@ Everything you need for a full stratux installation in your airplane.
 - I use simple BEC connectors to connect to the aircraft power, e.g. here [ebay](https://www.ebay.de/itm/323903318182?hash=item4b6a2468a6:g:yAAAAOSwbl9d7lYK) 
 - M3 screws to build the aluminum case and M4 screws to fit the instrument into the airplane
 - depending on your installation, you additionally need external antennas as well as an external gps receiver, e.g. [reichelt](https://www.reichelt.de/beidou-gps-antenne-sma-3-m-navilock-60554-p160982.html?&trstct=pos_13&nbc=1)
-- small black screws for the 3d printed front, e.g. 
+- small black M2 screws for the 3d printed front, e.g. [amazon](https://www.amazon.de/gp/product/B07RYLM9N2/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 
 ## Hints for building
 - First 3D print the front, consisting of 2 parts. Install the display from the back in the inner part with small screws 2x4 mm
@@ -42,6 +42,7 @@ Everything you need for a full stratux installation in your airplane.
 - Install the raspberry 3B via at least 20 mm long brass holders on the right, just on top of the fan.
 
 - Install all 4 SMA connectors at the back. Cut holes in the back to get air flow into the case.
+- Adjust the LM2596 step down converter to an output voltage of 5 V. Do this by connecting the input to some voltage between 8 and 40 V. I use an old laptop power supply with 19 V.
 - Connect all cables.
 
 Here are some pictures from the building process.
