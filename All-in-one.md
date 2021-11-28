@@ -11,7 +11,7 @@ Everything you need for a full stratux installation in your airplane.
   - NoElec SDRs
   - Short USB cable
 - Step-Down power converter to connect to 12 or 24 v:    LM2596   (lots of suppliers)
-- 1.5 inch RGB OLED display [waveshare](https://www.waveshare.com/wiki/1.5inch_RGB_OLED_Module), e.g. supplied by [welectron (https://www.welectron.com/Waveshare-14747-15inch-RGB-OLED-Module)
+- 1.5 inch RGB OLED display [waveshare](https://www.waveshare.com/wiki/1.5inch_RGB_OLED_Module), e.g. supplied by [welectron (https://www.welectron.com/Waveshare-14747-15inch-RGB-OLED-Module)]
 - SD card extender to be able to access the SD from the front, e.g. supplied by [reichelt](https://www.reichelt.de/de/de/raspberry-pi-microsd-verlaengerung-flexibel-15cm-rpi-msd-fl15-p223611.html?PROVID=2788&gclid=EAIaIQobChMIrLqtu_m69AIVV5BoCR174QwlEAQYBCABEgKnVvD_BwE&&r=1)
 - Aluminum sheets 0.5 mm thick for the case and a small part Aluminum sheet 1.0 mm for the back of the case. The case has dimension 64 x 64 x 150 mm (There is no need for aircraft grade aluminum, simple AlMg3 works good and is easier to bend)
 - 3D printed front. I suggest ASA material, e.g. [3Djake](https://www.3djake.de/3djake/asa-schwarz)
@@ -21,4 +21,29 @@ Everything you need for a full stratux installation in your airplane.
 - I use simple BEC connectors to connect to the aircraft power, e.g. here [ebay](https://www.ebay.de/itm/323903318182?hash=item4b6a2468a6:g:yAAAAOSwbl9d7lYK) 
 - M3 screws to build the aluminum case and M4 screws to fit the instrument into the airplane
 - depending on your installation, you additionally need external antennas as well as an external gps receiver, e.g. [reichelt](https://www.reichelt.de/beidou-gps-antenne-sma-3-m-navilock-60554-p160982.html?&trstct=pos_13&nbc=1)
- 
+
+## Hints for building
+- First 3D print the front, consisting of 2 parts. Install the display from the back in the inner part with small screws 2x4 mm
+- Install and weld cable to the 3 micro-switches in the front.
+- Install the sd card extender in the front and fix it from the back with hot-glue
+
+- Cut the aluminum case consisting of
+  - part 1 "main": cut 3x64mm x 150mm from aluminum 0.5 mm. Bend 2 times at 64mm.
+  - part 2 "top cover":  (65+7+7)mm x 150. Bend so that the inner dimension is 65 mm.
+  - part 3 "backside": (64x64)mm + sides a 7mm x 64 mm. Use aluminum 1 mm thick. 1mm aluminum is preferred here to be able to top the thread into the aluminum.
+- put the case together and drill holes at the front an the backside. Tap 3 mm threading into the front and the back.
+
+- Install the T-beam on the left side of the case with 5 mm brass holders. Connect the antenna and gps via a an ipx-sma cable.
+- Install the LM2596 step down converter also on the left with 5 mm brass holders.
+
+- Install the fan on the right side using the noise dampeners. Cut opening holes to get enough air out on the right side.
+- Install the raspberry 3B via at least 20 mm long brass holders on the right, just on top of the fan.
+
+- Install all 4 SMA connectors at the back. Cut holes in the back to get air flow into the case.
+- Connect all cables.
+
+Here are some pictures from the building process.
+
+| Building process |  |  |
+| ---- | ----- | ---- | ---- |
+| |  | | | 
