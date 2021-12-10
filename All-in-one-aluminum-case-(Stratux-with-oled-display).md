@@ -47,7 +47,28 @@ Everything you need for a full stratux installation in your airplane.
 
 - Install all 4 SMA connectors at the back. Cut holes in the back to get air flow into the case.
 - Adjust the LM2596 step down converter to an output voltage of 5 V. Do this by connecting the input to some voltage between 8 and 40 V. I use an old laptop power supply with 19 V.
-- Connect all cables.
+- Connect all cables. Some hints for the connections:
+  - Power connections to raspberry PI 3B:  You can solder power cables to the Pi 3B by
+    | Cable  | Connection Point on Pi 3 |
+    | ------------- | ------------- |
+    | VCC + 5V  | PP2 point (near the USB mini power connector) |
+    | GND | Weld to large fixing point of network or USB connectors  |
+
+  - Power connections to a Pi Zero (if you use one) : Since the zero has no voltage protection, you can directly solder the power cables into the GPIO holes:
+    | Cable  | Connection Point on Pi 3 |
+    | ------------- | ------------- |
+    | VCC + 5V  | PIN #2 or Pin #4 at GPIO |
+    | GND | PIN #6 at GPIO  |
+
+  - Connecting the GY-91 Gyro Sensor and Barometric Sensor: Weld the cables on to the GY-91. On the Pi you either have to weld cables to the GPIO pin or the better choice is to connect via "Dupont" connectors to the GPIO pins
+ 
+    | Connection on GY-91| Connection Point on Pi 3 |
+    | ------------- | ------------- |
+    | VCC +3.3 V  | PIN #1 at GPIO |
+    | GND | PIN #9 at GPIO |
+    | SDA | PIN #3 at GPIO |
+    | SLC | PIN #5 at GPIO |
+
 
 Here are some pictures from the building process.
 
