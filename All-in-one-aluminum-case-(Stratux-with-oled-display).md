@@ -55,7 +55,7 @@ Everything you need for a full stratux installation in your airplane.
     | GND | Solder to large fixing point of network or USB connectors  |
 
   - Power connections to a Pi Zero (if you use one) : Since the zero has no voltage protection, you can directly solder the power cables into the GPIO holes:
-    | Cable  | Connection Point on Pi 3 |
+    | Cable  | Connection Point on Pi Zero or Zero2 |
     | ------------- | ------------- |
     | VCC + 5V  | PIN #2 or Pin #4 at GPIO |
     | GND | PIN #6 at GPIO  |
