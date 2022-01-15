@@ -2,7 +2,7 @@ Everything you need for a full stratux installation in your airplane.
 
 | ALL-IN-ONE | | | | |
 |----------------------------|-----------------------------|-----------------------------|---------------------------|--------------------------|
-| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20OLED%201.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20OLED%202.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20OLED%203.jpg)| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20OLED%204.jpg)| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20OLED%205.jpg) |
+| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20Epaper%201.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20OLED%202.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20OLED%203.jpg)| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20OLED%204.jpg)| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20OLED%205.jpg) |
 
 ## List of materials
 - Everything you need for a stratux with OGN transmit capabilities, see here [on the main stratux page](https://github.com/b3nn0/stratux/wiki/Build-example-3:-Include-transmission-capabilities,-so-others-can-see-you-as-well)
@@ -25,19 +25,22 @@ Everything you need for a full stratux installation in your airplane.
 - depending on your installation, you additionally need external antennas as well as an external gps receiver, e.g. [reichelt](https://www.reichelt.de/beidou-gps-antenne-sma-3-m-navilock-60554-p160982.html?&trstct=pos_13&nbc=1)
 
 ## 3D print files
-- OpenScad (if you want to modify something) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/57-front.scad)
-- STL-File (for direct printing) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/57-front.stl)
+- OpenScad (if you want to modify something) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/80-mm-Epaper.scad)
+- STL-File (for direct printing) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/80-mm-Epaper-for-printing.stl)
 
 ## Hints for building
-- First 3D print the front, consisting of 2 parts, cover and the front. Install the display from the back in the inner part with small screws 2x4 mm
-- Install and weld cable to the 3 micro-switches in the front.
+- First 3D print the front, consisting of 2 parts, cover and the front. 
+- First mount the Epaper hat in the hole inside the front (use 2 mm screws for that)
+- Connect the epaper display (be careful). If you want, you can just clue it on the front.
+- Put the cover on top of the epaper and front and push slightly. The epaper display should now be held exactly in the front/cover.
+- Install and solder cable to 3 micro-switches (17 mm or 20 mm long switches). Install the micro-switches in the front, using M2 screws and using the printed back-holder
 - Install the sd card extender in the front and fix it from the back with hot-glue
 
 - Cut the aluminum case consisting of
-  - part 1 "main": cut 3x64mm x 150mm from aluminum 0.5 mm. Bend 2 times at 64mm.
-  - part 2 "top cover":  (65+7+7)mm x 150. Bend so that the inner dimension is 65 mm.
-  - part 3 "backside": (64x64)mm + sides a 7mm x 64 mm. Use aluminum 1 mm thick. 1mm aluminum is preferred here to be able to top the thread into the aluminum.
-- put the case together and drill holes at the front and the backside. Tap 3 mm threading into the front and the back. Tap 4 mm threading in the front for the fixing screws of the instrument panel.
+  - part 1 "main": cut (8+9+30+9+8)mm  x 150mm from aluminum 0.5 mm. Bend 4 times at 8 + 9 + 30 + 8 + 9.
+  - part 2 "top cover":  (16+9+30+9+16)mm x 150. Bend 4 times at 16 + 9 + 30 + 9+ 16.
+  - part 3 "backside": (58x30)mm end dimension + sides a 7mm length. Use aluminum 1 mm thick. 1mm aluminum is preferred here to be able to top the thread into the aluminum.
+- put the case together and drill holes at the front and the backside. Tap 3 mm threading into the front and the back. 
 
 - Install the T-beam on the left side of the case with 5 mm brass holders. Connect the antenna and gps via a an ipx-sma cable.
 - Install the LM2596 step down converter also on the left with 5 mm brass holders.
@@ -74,4 +77,6 @@ Here are some pictures from the building process.
 
 | Building process |  |  |
 | ------------------------------------------ | ---------------------------------------------------------- | --------------------------------------------------------- | 
-| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/Building%201.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/Building%202.jpg)  | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/Building%203.jpg) | 
+| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20Epaper%202.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20Epaper%203.jpg)  | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20Epaper%204.jpg) | 
+| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20Epaper%205.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20Epaper%206.jpg)  | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20Epaper%207.jpg) | 
+| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20Epaper%208.jpg) | 
