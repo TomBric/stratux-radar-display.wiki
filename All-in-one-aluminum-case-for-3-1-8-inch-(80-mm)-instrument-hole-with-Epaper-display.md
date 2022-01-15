@@ -1,8 +1,8 @@
 Everything you need for a full stratux installation in your airplane. 
 
 
-|----------------------------|
-| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20Epaper%201.jpg) |
+
+![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20Epaper%201.jpg)
 
 ## List of materials
 - Everything you need for a stratux with OGN transmit capabilities, see here [on the main stratux page](https://github.com/b3nn0/stratux/wiki/Build-example-3:-Include-transmission-capabilities,-so-others-can-see-you-as-well)
