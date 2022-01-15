@@ -30,7 +30,7 @@ Everything you need for a full stratux installation in your airplane.
 
 ## Hints for building
 - First 3D print the front, consisting of 2 parts. Install the display from the back in the inner part with small screws 2x4 mm
-- Install and weld cable to the 3 micro-switches in the front.
+- Install and solder cable to the 3 micro-switches in the front.
 - Install the sd card extender in the front and fix it from the back with hot-glue
 
 - Cut the aluminum case consisting of
