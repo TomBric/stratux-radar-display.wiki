@@ -31,7 +31,7 @@ Everything you need for a full stratux installation in your airplane.
 
 ## Hints for building
 - First 3D print the front, consisting of 3 parts: front, cover and latch for the micro switches. 
-- First mount the Epaper-hat into the space inside the front (use 2 mm screws for that)
+- First mount the Epaper-adapter into the space inside the front (use 2 mm screws for that)
 - Connect the epaper display (be careful). If you want, you can just clue it on the front.
 - Put the cover on top of the epaper and front and push slightly. The epaper display should now be held exactly in the front/cover.
 - Install and solder cable to 3 micro-switches (17 mm or 20 mm long switches). Install the micro-switches in the front, using M2 screws and using the printed back-latch
