@@ -15,14 +15,14 @@ Everything you need for a full stratux installation in your airplane.
 - 3.7 inch Epaper display 18381, [waveshare](https://www.waveshare.com/product/displays/e-paper/epaper-2/3.7inch-e-paper.htm), e.g. supplied by [welectron](https://www.welectron.com/Waveshare-18381-37inch-e-Paper)
 - Epaper Driver Hat 13512 (universal) [waveshare](https://www.waveshare.com/e-Paper-Driver-HAT.htm), e.g. supplied by [welectron](https://www.welectron.com/Waveshare-13512-e-Paper-Driver-HAT)
 - SD card extender to be able to access the SD from the front, e.g. supplied by [reichelt](https://www.reichelt.de/de/de/raspberry-pi-microsd-verlaengerung-flexibel-15cm-rpi-msd-fl15-p223611.html?PROVID=2788&gclid=EAIaIQobChMIrLqtu_m69AIVV5BoCR174QwlEAQYBCABEgKnVvD_BwE&&r=1)
-- Aluminum sheets 0.5 mm thick for the case and a small part Aluminum sheet 1.0 mm for the back of the case. The case has dimension 64 x 64 x 150 mm (There is no need for aircraft grade aluminum, simple AlMg3 works good and is easier to bend)
+- Aluminum sheets 0.5 mm thick for the case and a small part Aluminum sheet 1.0 mm for the back of the case. The case has dimension 58 x 30 x 150 mm (There is no need for aircraft grade aluminum, simple AlMg3 works good and is easier to bend)
 - 3D printed front. I suggest ASA material, e.g. [3Djake](https://www.3djake.de/3djake/asa-schwarz)
 - 3 x micro switches 6x6 mm, length 17mm or 20mm (lots of suppliers, [reichelt](https://www.reichelt.de/kurzhubtaster-6x6mm-hoehe-9-5mm-12v-vertikal-taster-3301b-p27893.html?PROVID=2788&gclid=EAIaIQobChMI_JTptfu69AIVRI9oCR2PggmmEAQYAiABEgICS_D_BwE) or ebay)
 - silent cooler fan Noctua NF-A4x10 5V, e.g. available here [amazon](https://www.amazon.de/dp/B00NEMGCIA/ref=emc_b_5_t)
 - distance holder (brass) and screws 2.5mm, lots of suppliers, e.g. [amazon](https://www.amazon.de/beihuazi%C2%AE-Abstandshalter-Distanzh%C3%BClsen-Abstandsbolzen-Raspberry/dp/B08M3BVC9Q/ref=asc_df_B08M3BVC9Q/?tag=googshopde-21&linkCode=df0&hvadid=474108571147&hvpos=&hvnetw=g&hvrand=16640392095588071284&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9044600&hvtargid=pla-1026068510543&psc=1&th=1&psc=1)
 - I use simple BEC connectors to connect to the aircraft power, e.g. here [ebay](https://www.ebay.de/itm/323903318182?hash=item4b6a2468a6:g:yAAAAOSwbl9d7lYK) 
-- M3 screws to build the aluminum case and M4 screws to fit the instrument into the airplane
-- small black M2 screws for fixing the hat or the micro switches, e.g. [amazon](https://www.amazon.de/gp/product/B07RYLM9N2/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+- M3 screws to build the aluminum case and M4 or M3 screws to fit the instrument into the airplane. 
+- small black M2 screws for fixing the epaper-hat and the micro switches, e.g. [amazon](https://www.amazon.de/gp/product/B07RYLM9N2/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 - depending on your installation, you additionally need external antennas as well as an external gps receiver, e.g. [reichelt](https://www.reichelt.de/beidou-gps-antenne-sma-3-m-navilock-60554-p160982.html?&trstct=pos_13&nbc=1)
 
 ## 3D print files
@@ -30,23 +30,24 @@ Everything you need for a full stratux installation in your airplane.
 - STL-File (for direct printing) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/80-mm-Epaper-for-printing.stl)
 
 ## Hints for building
-- First 3D print the front, consisting of 2 parts, cover and the front. 
-- First mount the Epaper hat in the hole inside the front (use 2 mm screws for that)
+- First 3D print the front, consisting of 3 parts: front, cover and latch for the micro switches. 
+- First mount the Epaper-hat into the space inside the front (use 2 mm screws for that)
 - Connect the epaper display (be careful). If you want, you can just clue it on the front.
 - Put the cover on top of the epaper and front and push slightly. The epaper display should now be held exactly in the front/cover.
-- Install and solder cable to 3 micro-switches (17 mm or 20 mm long switches). Install the micro-switches in the front, using M2 screws and using the printed back-holder
+- Install and solder cable to 3 micro-switches (17 mm or 20 mm long switches). Install the micro-switches in the front, using M2 screws and using the printed back-latch
 - Install the sd card extender in the front and fix it from the back with hot-glue
 
 - Cut the aluminum case consisting of
-  - part 1 "main": cut (8+9+30+9+8)mm  x 150mm from aluminum 0.5 mm. Bend 4 times at 8 + 9 + 30 + 8 + 9.
+  - part 1 "main": cut (8+9+30+9+8)mm  x 150mm from aluminum 0.5 mm. Bend 4 times at 8 + 9 + 30 + 8 + 9 (see pictures below)
   - part 2 "top cover":  (16+9+30+9+16)mm x 150. Bend 4 times at 16 + 9 + 30 + 9+ 16.
   - part 3 "backside": (58x30)mm end dimension + sides a 7mm length. Use aluminum 1 mm thick. 1mm aluminum is preferred here to be able to top the thread into the aluminum.
 - put the case together and drill holes at the front and the backside. Tap 3 mm threading into the front and the back. 
 
 - Install the T-beam on the left side of the case with 5 mm brass holders. Connect the antenna and gps via a an ipx-sma cable.
+- Install the epaper-connection-hat partly over the T-Beam. You can use 3 12.5 mm brass holders and partly overlap it over the T-Beam. 
 - Install the LM2596 step down converter also on the left with 5 mm brass holders.
 
-- Install the fan on the right side using the noise dampeners. Cut opening holes to get enough air out on the right side.
+- Install the fan on the right side using the noise dampeners. Cut opening holes to get enough air out or in on the right side.
 - Install the raspberry 3B via at least 20 mm long brass holders on the right, just on top of the fan.
 
 - Install all 4 SMA connectors at the back. Cut holes in the back to get air flow into the case.
