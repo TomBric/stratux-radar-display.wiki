@@ -1,6 +1,6 @@
 Everything you need for a full stratux installation in your airplane. 
 
-| ALL-IN-ONE | | | | |
+
 |----------------------------|
 | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20Epaper%201.jpg) |
 
