@@ -16,7 +16,7 @@ Everything you need for a full stratux installation in your airplane.
 - 3.7 inch Epaper display 18381, [waveshare](https://www.waveshare.com/product/displays/e-paper/epaper-2/3.7inch-e-paper.htm), e.g. supplied by [welectron](https://www.welectron.com/Waveshare-18381-37inch-e-Paper)
 - Epaper Driver Hat 13512 (universal) [waveshare](https://www.waveshare.com/e-Paper-Driver-HAT.htm), e.g. supplied by [welectron](https://www.welectron.com/Waveshare-13512-e-Paper-Driver-HAT)
 - SD card extender to be able to access the SD from the front, e.g. supplied by [reichelt](https://www.reichelt.de/de/de/raspberry-pi-microsd-verlaengerung-flexibel-15cm-rpi-msd-fl15-p223611.html?PROVID=2788&gclid=EAIaIQobChMIrLqtu_m69AIVV5BoCR174QwlEAQYBCABEgKnVvD_BwE&&r=1)
-- Aluminum sheets 0.5 mm thick for the case and a small part Aluminum sheet 1.0 mm for the back of the case. The case has dimension 58 x 30 x 150 mm (There is no need for aircraft grade aluminum, simple AlMg3 works good and is easier to bend)
+- Aluminum sheets 0.5 mm thick for the case and a small part Aluminum sheet 1.0 mm for the back of the case. The case has dimension 72 x 44 x 150 mm (There is no need for aircraft grade aluminum, simple AlMg3 works good and is easier to bend)
 - 3D printed front. I suggest ASA material, e.g. [3Djake](https://www.3djake.de/3djake/asa-schwarz)
 - 3 x micro switches 6x6 mm, length 17mm or 20mm (lots of suppliers, [reichelt](https://www.reichelt.de/kurzhubtaster-6x6mm-hoehe-9-5mm-12v-vertikal-taster-3301b-p27893.html?PROVID=2788&gclid=EAIaIQobChMI_JTptfu69AIVRI9oCR2PggmmEAQYAiABEgICS_D_BwE) or ebay)
 - silent cooler fan Noctua NF-A4x10 5V, e.g. available here [amazon](https://www.amazon.de/dp/B00NEMGCIA/ref=emc_b_5_t)
