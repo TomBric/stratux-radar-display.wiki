@@ -56,4 +56,4 @@ You can either use Aluminum (0.5 mm sheets) for building the case or use the pro
 
 Cooling should not be a problem, the case is large enough and has opening holes. No fan is required for the Pi Zero/ Pi Zero 2.
 
-As a final step install the provided stratux-radar-display image with Raspberry Pi Imager on a 16 GB sd card.
+As a final step install the provided stratux-radar-display image with Raspberry Pi Imager on a at least 16 GB sd card.
