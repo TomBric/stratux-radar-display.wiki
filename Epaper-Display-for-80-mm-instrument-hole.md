@@ -12,10 +12,12 @@ This is an inspriation how you can build an Epaper-Display for your 80 mm instru
 - distance holder (brass) and screws 2.5mm, lots of suppliers, e.g. [amazon](https://www.amazon.de/beihuazi%C2%AE-Abstandshalter-Distanzh%C3%BClsen-Abstandsbolzen-Raspberry/dp/B08M3BVC9Q/ref=asc_df_B08M3BVC9Q/?tag=googshopde-21&linkCode=df0&hvadid=474108571147&hvpos=&hvnetw=g&hvrand=16640392095588071284&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9044600&hvtargid=pla-1026068510543&psc=1&th=1&psc=1)
 - small black M2 screws for fixing the epaper-hat and the micro switches, e.g. [amazon](https://www.amazon.de/gp/product/B07RYLM9N2/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 You can either use Aluminum (0.5 mm sheets) for building the case or use the provided 3D print files to fully 3D print your instrument.
+- D-SUB 9 pole male and female connector for power supply at the back, e.g. [reichelt](https://www.reichelt.de/de/de/d-sub-buchse-9-polig-loetkelch-d-sub-bu-09-p6948.html?r=1), [reichelt](https://www.reichelt.de/d-sub-stecker-9-polig-loetkelch-d-sub-st-09-p6985.html), [reichelt](https://www.reichelt.de/d-sub-kappe-f-9-polig-d-sub-schwarz-gerade-kappe-kg-09-p114016.html), [reichelt](https://www.reichelt.de/d-sub-schraubsverriegelungssatz-bkl-10120291-p235632.html?search=D-SUB+schraube)
+- for Intercom sound: [USB-Sound adapter](https://www.raspberrypi-spy.co.uk/2019/06/using-a-usb-audio-device-with-the-raspberry-pi/)
 
 
 ## 3D print files
-- OpenScad (if you want to modify something) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/80-mm-Epaper-Display-only.scad)
+- OpenScad (if you want to modify something) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/80-mm-Epaper-Display-only.scad). Modifying the value of "display_offset = 0;" from -8 to +8 allows you to move the front to the left or to the right
 - STL-File (for direct printing) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/80-mm-Epaper-Display-only.stl)
 
 ## Hints for building
@@ -25,7 +27,7 @@ You can either use Aluminum (0.5 mm sheets) for building the case or use the pro
 - Put the cover on top of the epaper and front and push slightly. The epaper display should now be held exactly in the front/cover.
 - Install and solder cable to 3 micro-switches (17 mm or 20 mm long switches). Install the micro-switches in the front, using M2 screws and using the printed back-latch
 - Install the sd card extender in the front and fix it from the back with hot-glue
-- connect all cable and test the functionality of the display
+- connect all cables and test the functionality of the display
 
 - Cut the aluminum case or print the case in 3D
 
@@ -33,14 +35,24 @@ You can either use Aluminum (0.5 mm sheets) for building the case or use the pro
 - On top of the Epaper-hat install the Pi Zero 2 with brass holders
 
 - Install the LM2596S step down converter on the left side of the case, again using brass holders
-- If you additionally want to connect sound via cable to your Intercom install the USB sound card soldering it on to the Zero
 
 
-  - Power connections to a Pi Zero: Since the zero has no voltage protection, you can directly solder the power cables into the GPIO holes:
+- Power connections to a Pi Zero: Since the zero has no voltage protection, you can directly solder the power cables into the GPIO holes:
     | Cable  | Connection Point on Pi Zero or Zero2 |
     | ------------- | ------------- |
     | VCC + 5V  | PIN #2 or Pin #4 at GPIO |
     | GND | PIN #6 at GPIO  |
+
+- If you additional want a line based sound output to your intercom, connect the usb sound card to the Pi Zero:
+    | Cable  | Connection Point on Pi Zero or Zero2 |
+    | ------------- | ------------- |
+    | VCC + 5V  | PP1 |
+    | GND | PP6  |
+    | Data+| PP22  |
+    | Data-| PP23  |
+
+  see this illustration -> scroll down [here](https://www.raspberrypi-spy.co.uk/2019/06/using-a-usb-audio-device-with-the-raspberry-pi/)
+
 
 Cooling should not be a problem, the case is large enough and has opening holes. No fan is required for the Pi Zero/ Pi Zero 2.
 
