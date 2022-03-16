@@ -5,7 +5,7 @@ Overall the additional hardware is around 15 Euro from a cheap source.
 
 
 ## List of materials for the CO-sensor addition:
- - ADS1115 ACD breakout board, multiple sources, e.g. [Berrybase](https://www.berrybase.de/neu/ads1115-4-kanal-16-bit-ad-wandler-breakout-board)
+ - ADS1115 ADC breakout board, multiple sources, e.g. [Berrybase](https://www.berrybase.de/neu/ads1115-4-kanal-16-bit-ad-wandler-breakout-board)
  - Adafruit MICS-5524 breakout board, multiple source, e.g. from [China](https://www.ebay.de/itm/173888058158)
 
 
