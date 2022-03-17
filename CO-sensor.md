@@ -41,4 +41,4 @@ Alarmlevels:
 | 5 | 400 ppm CO for more than 30 seconds |
 
 ### Sensor calibration
-Every sensor is a little different, so you should calibrate your sensor. According to MICS-5524 datasheet please do the calibration after 24 hours of sensor operation. Put the sensor in fresh air and press "calibrate" in CO-mode. The software will take sample for 15 seconds and take this now as 1 ppm (the value of R0 resistance should be around 300-600 KOhms). The calibration value will be stored on the device, so you need to do it only once, but of course you can repeat it.
+Every sensor is a little different, so you should calibrate your sensor. According to MICS-5524 datasheet please do the calibration after 24 hours of sensor operation. Put the sensor in fresh air and press "calibrate" in CO-mode. The software will take samples for 15 seconds and take this now as 1 ppm (the value of R0 resistance should be around 300-600 KOhms). The calibration value will be stored on the device, so you need to do it only once, but of course you can repeat it.
