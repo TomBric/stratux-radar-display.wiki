@@ -26,3 +26,19 @@ Connections from MICS-5524 breakout sensor to ADS1115:
 | GND  | GND on ADS1115 |
 | A0 | A0 on ADS1115 |
 
+### CO Warner Software
+The stratux display has an additional mode which shows the current CO values as well as the values in the last hour of operation. So you can see peaks in the CO level. Additionally, also in the standard radar-mode CO-alarms will be displayed on the screen. CO-alarms will also be announced via audio (bluetooth or audio out). Currently the following alarm levels are implemented:
+
+
+Alarmlevels:  
+| Level | Condition |
+| ------------- | ------------- |
+| 0 | no co alarm |
+| 1  | 50 ppm CO for more than 5 mins |
+| 2 | 70 ppm CO for more than 3 mins |
+| 3 | 100 ppm CO for more than 2 mins |
+| 4 | 300 ppm CO for more than 1 min |
+| 5 | 400 ppm CO for more than 30 seconds |
+
+### Sensor calibration
+Every sensor is a little different, so you should calibrate your sensor. According to MICS-5524 datasheet please do the calibration after 24 hours of sensor operation. Put the sensor in fresh air and press "calibrate" in CO-mode. The software will take sample for 15 seconds and take this now as 1 ppm (the value of R0 resistance should be around 300-600 KOhms). The calibration value will be stored on the device, so you need to do it only once, but of course you can repeat it.
