@@ -3,7 +3,7 @@ CO (carbon monoxid) is a dangerous gas, especially in airplanes where it may ent
 I used the MICS-5524 sensor to detect CO and other critical gases in the cockpit. The sensor is mounted into the 3D-printed front of the display (in this case the epaper-version). The sensor is connected to an analogue-digital converter ADS1115 and then connected to the GPIO input.
 Overall the additional hardware is around 15 Euros from a cheap source.
 
-![CO-Warner](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/CO-Warner.jpg)
+![CO-Warner](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/CO-Warner2.jpg)
 
 ## List of materials for the CO-sensor addition:
  - ADS1115 ADC breakout board, multiple sources, e.g. [Berrybase](https://www.berrybase.de/neu/ads1115-4-kanal-16-bit-ad-wandler-breakout-board)
