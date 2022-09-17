@@ -39,9 +39,9 @@ Everything you need for a full stratux installation in your airplane.
 - Install the sd card extender in the front and fix it from the back with hot-glue
 
 - Cut the aluminum case consisting of
-  - part 1 "main": cut (8+9+30+9+8)mm  x 150mm from aluminum 0.5 mm. Bend 4 times at 8 + 9 + 30 + 8 + 9 (see pictures below)
-  - part 2 "top cover":  (16+9+30+9+16)mm x 150. Bend 4 times at 16 + 9 + 30 + 9+ 16.
-  - part 3 "backside": (58x30)mm end dimension + sides a 7mm length. Use aluminum 1 mm thick. 1mm aluminum is preferred here to be able to top the thread into the aluminum.
+  - part 1 "main": cut (57+9+30+9+57)mm  x 150mm from aluminum 0.5 mm. Bend 45 degrees 4 times at 57 + 9 + 30 + 8 + 57 (see pictures below)
+  - part 2 "top cover":  (10+9+30+9+10)mm x 150. Bend 4 times at 10 + 9 + 30 + 9+ 10.
+  - part 3 "backside": cut 1mm aluminum with a size of 76 x 60 mm. Draw lines horizontally at 8 + 7 + 30 + 7 + 8 mm. Vertically at 8 + 7 + 53 + 7 + 8 mm. Cut all corners at 8 + 7 = 15mm. Bend inside all 8 mm flanges 90 degrees. 1mm aluminum is preferred here to be able to top the thread into the aluminum.
 - put the case together and drill holes at the front and the backside. Tap 3 mm threading into the front and the back. 
 
 - Install the T-beam on the left side of the case with 5 mm brass holders. Connect the antenna and gps via a an ipx-sma cable.
