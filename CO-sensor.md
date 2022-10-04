@@ -5,6 +5,9 @@ Overall the additional hardware is around 15 Euros from a cheap source.
 
 ![CO-Warner](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/CO-Warner2.jpg)
 
+### Warning/Remark:
+_The sensitivity of the CO-sensor has not been certified! So the values displayed may not be correct especially not in your installation environment. I tested the sensor and adjusted the values as good as possible. Take displayed CO-values as an indication only!_
+
 ## List of materials for the CO-sensor addition:
  - ADS1115 ADC breakout board, multiple sources, e.g. [Berrybase](https://www.berrybase.de/neu/ads1115-4-kanal-16-bit-ad-wandler-breakout-board)
  - Adafruit MICS-5524 breakout board, multiple sources, e.g. from [China](https://www.ebay.de/itm/173888058158)
