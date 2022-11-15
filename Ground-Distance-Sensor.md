@@ -16,3 +16,12 @@ In my taildragger installation of the sensor is in the crossing of the gear legs
 # Sensor case
 Here you can find an STL file to print a case for the sensor. I used a small part of polycarbonat/Makrolon sheet (0.8 mm thick) for the window inside the case. You can just glue this small part into the case.
 
+# Sensor connections to Raspberry:  
+| Connection point at VL531L1X sensor | Pin number on Pi |
+| ------------- | ------------- |
+| VCC + 3.3V  | GPIO #1 3.3V|
+| GND | GPIO #6 GND |
+| SCL | GPIO #2 SCL | 
+| SDA | GPIO #3 SDA |
+ 
+
