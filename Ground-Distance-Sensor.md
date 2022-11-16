@@ -10,7 +10,7 @@ This are the current technical settings (can be changed in grounddistance.py):
 * distance measurements per second:  50 times
 * speed before start or after landing, when calculation of landing distance is done:  3 kts   
 
-After a stop is detected (less than 3 kts) the statistics are appended to /home/pi/stratux-radar-display/main/stratux-radar.stats. You can evaluate this file for all flights later on. But of course you can also see them on the display under "Stats" (pressing left button when being in distance-mode).
+After a stop is detected (less than 3 kts) the statistics are appended to /home/pi/stratux-radar-display/main/stratux-radar.stats. You can evaluate this file manually for all flights later on. But of course you can also see them while the display is still powered on the display under "Stats" (pressing left button when being in distance-mode). 
 
 Remark: If you do a touch-and-go and your speed will not be less than 3 kts, this landing will not be calculated and saved. So for a proper landing calculation you have to reach less than 3 kts on the runway.
 
