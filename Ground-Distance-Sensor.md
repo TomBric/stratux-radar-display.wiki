@@ -22,10 +22,10 @@ Below you can find an files to 3D-print a case for the sensor. I used "CJMCU-531
 * [STL for 3D print](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/GroundSensorCase_Flat_v01.stl)
 * [OpenScad Source if you need to modify](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/GroundSensorCase_Flat_v01.scad)
 
-. I used a small part of polycarbonat/Makrolon sheet (0.8 mm thick) for the window inside the case. You can just glue this small part into the case.
+I used a small part of polycarbonat/Makrolon sheet (0.8 mm thick) for the window inside the case. You can just glue this small part into the case.
 
 # Sensor connections to Raspberry:  
-| Connection point at VL531L1X sensor | Pin number on Pi |
+| Connection point at VL531L1X sensor board | Pin number on Pi |
 | ------------- | ------------- |
 | VCC + 3.3V  | GPIO #1 3.3V|
 | GND | GPIO #6 GND |
