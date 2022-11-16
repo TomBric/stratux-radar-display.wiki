@@ -3,12 +3,16 @@ VL53L1X is tme-of-flight distance sensor which can measure distances up to 4 met
 The sensor needs to be installed with direct visibility towards ground. Best position is near the main gear or at the bottom of the fuselage. 
 The sensor is then connected via 4 small cables to the stratux or stratux display (I2C).
 
-When stratux is powered up the ground distance is measured. The display assumes airborne when this distance is more the 20 cm higher.
+When stratux is powered up the ground distance is measured. The display assumes airborne when this distance is more than 20 cm higher.
 This are the current technical settings (can be changed in grounddistance.py):
 * airborne: distance > initial distance + 20 cm
 * landed after flight:  distance < initial distance + 7,5 cm
 * distance measurements per second:  50 times
 * speed before start or after landing, when calculation of landing distance is done:  3 kts   
+
+After a stop is detected (less than 3 kts) the statistics are appended to /home/pi/stratux-radar-display/main/stratux-radar.stats. You can evaluate this file for all flights later on. But of course you can also see them on the display under "Stats" (pressing left button when being in distance-mode).
+
+Remark: If you do a touch-and-go and your speed will not be less than 3 kts, this landing will not be calculated and saved. So for a proper landing calculation you have to reach less than 3 kts on the runway.
 
 # Installation example
 In my taildragger installation of the sensor is in the crossing of the gear legs (bungees).
