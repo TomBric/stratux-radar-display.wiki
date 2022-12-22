@@ -2,7 +2,7 @@ This is an inspriation how you can build an Epaper-Display for your 80 mm instru
 
 
 ## List of materials
-- Rasperry Pi Zero 2 W, many suppliers, e.g [welectron](https://www.welectron.com/Raspberry-Pi-Zero-2-W)
+- Rasperry Pi Zero 2 W, many suppliers, e.g. [welectron](https://www.welectron.com/Raspberry-Pi-Zero-2-W)
 - 3.7 inch Epaper display 18381, [waveshare](https://www.waveshare.com/product/displays/e-paper/epaper-2/3.7inch-e-paper.htm), e.g. supplied by [welectron](https://www.welectron.com/Waveshare-18381-37inch-e-Paper)
 - Epaper Driver Hat 13512 (universal) [waveshare](https://www.waveshare.com/e-Paper-Driver-HAT.htm), e.g. supplied by [welectron](https://www.welectron.com/Waveshare-13512-e-Paper-Driver-HAT)
 - SD card extender to be able to access the SD from the front, e.g. supplied by [reichelt](https://www.reichelt.de/de/de/raspberry-pi-microsd-verlaengerung-flexibel-15cm-rpi-msd-fl15-p223611.html?PROVID=2788&gclid=EAIaIQobChMIrLqtu_m69AIVV5BoCR174QwlEAQYBCABEgKnVvD_BwE&&r=1)
@@ -56,4 +56,4 @@ You can either use Aluminum (0.5 mm sheets) for building the case or use the pro
 
 Cooling should not be a problem, the case is large enough and has opening holes. No fan is required for the Pi Zero/ Pi Zero 2.
 
-As a final step install the provided stratux-radar-display image with Raspberry Pi Imager on a at least 16 GB sd card.
+As a final step install the provided stratux-radar-display image with Raspberry Pi Imager on an at least 16 GB sd card.

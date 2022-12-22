@@ -30,7 +30,7 @@ Connections from MICS-5524 breakout sensor to ADS1115:
 | A0 | A0 on ADS1115 |
 
 ### CO Warner Software
-The stratux display has an additional mode which shows the current CO values as well as the values in the last hour of operation. So you can see peaks in the CO level. Additionally, also in the standard radar-mode CO-alarms will be displayed on the screen. CO-alarms will also be announced via audio (bluetooth or audio out). Currently the following alarm levels are implemented:
+The stratux display has an additional mode which shows the current CO values as well as the values in the last hour of operation. So you can see peaks in the CO level. Additionally, also in the standard radar-mode CO-alarms will be displayed on the screen. CO-alarms will also be announced via audio (bluetooth or audio out). Currently, the following alarm levels are implemented:
 
 
 Alarmlevels:  
