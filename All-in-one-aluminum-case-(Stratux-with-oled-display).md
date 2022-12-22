@@ -1,7 +1,7 @@
 Everything you need for a full stratux installation in your airplane. 
 
 | ALL-IN-ONE | | | | |
-|----------------------------|-----------------------------|-----------------------------|---------------------------|--------------------------|
+| ----------------------------- | ----------------------------- | --------------------------- | -------------------------- |
 | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20OLED%201.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20OLED%202.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20OLED%203.jpg)| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20OLED%204.jpg)| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20OLED%205.jpg) |
 
 ## List of materials
@@ -39,7 +39,7 @@ Everything you need for a full stratux installation in your airplane.
   - part 3 "backside": (64x64)mm + sides a 7mm x 64 mm. Use aluminum 1 mm thick. 1mm aluminum is preferred here to be able to top the thread into the aluminum.
 - put the case together and drill holes at the front and the backside. Tap 3 mm threading into the front and the back. Tap 4 mm threading in the front for the fixing screws of the instrument panel.
 
-- Install the T-beam on the left side of the case with 5 mm brass holders. Connect the antenna and gps via a an ipx-sma cable.
+- Install the T-beam on the left side of the case with 5 mm brass holders. Connect the antenna and gps via an ipx-sma cable.
 - Install the LM2596 step down converter also on the left with 5 mm brass holders.
 
 - Install the fan on the right side using the noise dampeners. Cut opening holes to get enough air out on the right side.
@@ -61,7 +61,6 @@ Everything you need for a full stratux installation in your airplane.
     | GND | PIN #6 at GPIO  |
 
   - Connecting the GY-91 Gyro Sensor and Barometric Sensor: Solder the cables on to the GY-91. On the Pi you either have to solder cables to the GPIO pin or the better choice is to connect via crimping of "Dupont" connectors to the GPIO pins
- 
     | Connection on GY-91| Connection Point on Pi 3 |
     | ------------- | ------------- |
     | VCC +3.3 V  | PIN #1 at GPIO |
@@ -71,7 +70,6 @@ Everything you need for a full stratux installation in your airplane.
 
 
 Here are some pictures from the building process.
-
 | Building process |  |  |
 | ------------------------------------------ | ---------------------------------------------------------- | --------------------------------------------------------- | 
 | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/Building%201.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/Building%202.jpg)  | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/Building%203.jpg) | 

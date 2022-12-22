@@ -9,4 +9,4 @@ no-code/3D-files
 
 Recommendation for a stabile power-step-down module from my side is LM2596. A cheap module that you can find from different sources. 12V or 24V power from the aircraft may be connected.
 
-As connectors we have good experiences with BEC connectors from RC-planes. 
+As connectors, you can use BEC connectors from RC-planes or if you want to have it more professional, use D_SUB 9 connectors.

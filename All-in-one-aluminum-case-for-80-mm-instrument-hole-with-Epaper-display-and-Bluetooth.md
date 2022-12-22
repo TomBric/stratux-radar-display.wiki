@@ -12,7 +12,7 @@ Everything you need for a full stratux installation in your airplane.
   - GY 91 sensor (BMP280, MPU 9250), [amazon](https://www.amazon.de/gp/product/B072M7S5NP/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
   - Short USB cable, many types, e.g. [amazon](https://www.amazon.de/gp/product/B00ECJAFLE/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)
 - Step-Down power converter to connect to 12 or 24 v:    LM2596   (lots of suppliers), [ebay](https://www.ebay.de/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313&_nkw=LM2596&_sacat=0)
-- Rasperry Pi Zero 2 W, many suppliers, e.g [welectron](https://www.welectron.com/Raspberry-Pi-Zero-2-W)
+- Rasperry Pi Zero 2 W, many suppliers, e.g. [welectron](https://www.welectron.com/Raspberry-Pi-Zero-2-W)
 - 3.7 inch Epaper display 18381, [waveshare](https://www.waveshare.com/product/displays/e-paper/epaper-2/3.7inch-e-paper.htm), e.g. supplied by [welectron](https://www.welectron.com/Waveshare-18381-37inch-e-Paper)
 - Epaper Driver Hat 13512 (universal) [waveshare](https://www.waveshare.com/e-Paper-Driver-HAT.htm), e.g. supplied by [welectron](https://www.welectron.com/Waveshare-13512-e-Paper-Driver-HAT)
 - SD card extender to be able to access the SD from the front, e.g. supplied by [reichelt](https://www.reichelt.de/de/de/raspberry-pi-microsd-verlaengerung-flexibel-15cm-rpi-msd-fl15-p223611.html?PROVID=2788&gclid=EAIaIQobChMIrLqtu_m69AIVV5BoCR174QwlEAQYBCABEgKnVvD_BwE&&r=1)
@@ -44,7 +44,7 @@ Everything you need for a full stratux installation in your airplane.
   - part 3 "backside": cut 1mm aluminum with a size of 76 x 60 mm. Draw lines horizontally at 8 + 7 + 30 + 7 + 8 mm. Vertically at 8 + 7 + 53 + 7 + 8 mm. Cut all corners at 8 + 7 = 15mm. Bend inside all 8 mm flanges 90 degrees. 1mm aluminum is preferred here to be able to top the thread into the aluminum.
 - put the case together and drill holes at the front and the backside. Tap 3 mm threading into the front and the back. 
 
-- Install the T-beam on the left side of the case with 5 mm brass holders. Connect the antenna and gps via a an ipx-sma cable.
+- Install the T-beam on the left side of the case with 5 mm brass holders. Connect the antenna and gps via an ipx-sma cable.
 - Install the Pi Zero 2 W on the bottom of the case. Take care to face the sd-card to the back, so that you can access it from the back. Solder the epaper-hat cables to the GPIO-Pins of the Pi Zero. 
 - Install the epaper-connection-hat partly over the T-Beam. You can use 3 12.5 mm brass holders and partly overlap it over the T-Beam. 
 - Install the LM2596 step down converter also on the left with 5 mm brass holders.
@@ -54,34 +54,32 @@ Everything you need for a full stratux installation in your airplane.
 
 - Install all 4 SMA connectors at the back. Cut holes in the back to get air flow into the case.
 - Adjust the LM2596 step down converter to an output voltage of 5 V. Do this by connecting the input to some voltage between 8 and 40 V. I use an old laptop power supply with 19 V.
-- Connect all cables. Some hints for the connections:
-  - Power connections to raspberry PI 3B:  You can solder power cables to the Pi 3B by
-    | Cable  | Connection Point on Pi 3 |
-    | ------------- | ------------- |
-    | VCC + 5V  | PP2 point (near the USB mini power connector) |
-    | GND | Solder to large fixing point of network or USB connectors  |
+  - Connect all cables. Some hints for the connections:
+    - Power connections to raspberry PI 3B:  You can solder power cables to the Pi 3B by
+      | Cable  | Connection Point on Pi 3 |
+      | ------------- | ------------- |
+      | VCC + 5V  | PP2 point (near the USB mini power connector) |
+      | GND | Solder to large fixing point of network or USB connectors  |
 
-  - Power connections to a Pi Zero (if you use one) : Since the zero has no voltage protection, you can directly solder the power cables into the GPIO holes:
-    | Cable  | Connection Point on Pi Zero or Zero2 |
-    | ------------- | ------------- |
-    | VCC + 5V  | PIN #2 or Pin #4 at GPIO |
-    | GND | PIN #6 at GPIO  |
+    - Power connections to a Pi Zero (if you use one) : Since the zero has no voltage protection, you can directly solder the power cables into the GPIO holes:
+      | Cable  | Connection Point on Pi Zero or Zero2 |
+      | ------------- | ------------- |
+      | VCC + 5V  | PIN #2 or Pin #4 at GPIO |
+      | GND | PIN #6 at GPIO  |
 
-  - Connecting the GY-91 Gyro Sensor and Barometric Sensor: Solder the cables on to the GY-91. On the Pi you either have to solder cables to the GPIO pin or the better choice is to connect via crimping of "Dupont" connectors to the GPIO pins
- 
-    | Connection on GY-91| Connection Point on Pi 3 |
-    | ------------- | ------------- |
-    | VCC +3.3 V  | PIN #1 at GPIO |
-    | GND | PIN #9 at GPIO |
-    | SDA | PIN #3 at GPIO |
-    | SLC | PIN #5 at GPIO |
+      - Connecting the GY-91 Gyro Sensor and Barometric Sensor: Solder the cables on to the GY-91. On the Pi you either have to solder cables to the GPIO pin or the better choice is to connect via crimping of "Dupont" connectors to the GPIO pins 
+      | Connection on GY-91| Connection Point on Pi 3 | 
+      | ------------- | ------------- |
+      | VCC +3.3 V  | PIN #1 at GPIO |
+      | GND | PIN #9 at GPIO |
+      | SDA | PIN #3 at GPIO |
+      | SLC | PIN #5 at GPIO |
 
 All in all the space inside the case is limited, so it will take some consideration and care when putting it all in. But it works and fits. Cooling should not be a problem, the fan cools enough for all components.
 
 As a final step install stratux on the Pi 3B using the sd card in the front. Install the display software on the Pi Zero. 
 
 Here are some pictures from the building process.
-
 | Building process |  |  |
 | ------------------------------------------ | ---------------------------------------------------------- | --------------------------------------------------------- | 
 | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20Epaper%202.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20Epaper%203.jpg)  | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/All-in-one%20Epaper%204.jpg) | 
