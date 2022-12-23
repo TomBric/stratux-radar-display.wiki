@@ -4,7 +4,7 @@ The sensor needs to be installed with direct visibility towards ground. Best pos
 The sensor is then connected via 4 small cables to the stratux or stratux display (I2C).
 
 When stratux is powered up the ground distance is measured. The display assumes airborne when this distance is more than 20 cm higher.
-This are the current technical settings (can be changed in grounddistance.py):
+These are the current technical settings (can be changed in grounddistance.py):
 * airborne: distance > initial distance + 20 cm
 * landed after flight:  distance < initial distance + 7,5 cm
 * distance measurements per second:  50 times
@@ -21,19 +21,19 @@ In my taildragger installation of the sensor is in the crossing of the gear legs
 | ![GroundSensor](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/Sensor2.jpg) | ![GroundSensor](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/Sensor1.jpg) |
 
 # Sensor case
-Below you can find an files to 3D-print a case for the sensor. I used "CJMCU-531 Vl53l1X sensor" available from different sources, e.g.   
+Below you can find all files to 3D-print a case for the sensor. I used "CJMCU-531 Vl53l1X sensor" available from different sources, e.g.   
 [Ebay](https://www.ebay.de/itm/274416718958):
 * [STL for 3D print](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/GroundSensorCase_Flat_v01.stl)
 * [OpenScad Source if you need to modify](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/GroundSensorCase_Flat_v01.scad)
 
 I used a small part of polycarbonat/Makrolon sheet (0.8 mm thick) for the window inside the case. You can just glue this small part into the case.
 
-# Sensor connections to Raspberry:  
+# Sensor connections to Raspberry:
 | Connection point at VL531L1X sensor board | Pin number on Pi |
-| ------------- | ------------- |
-| VCC + 3.3V  | GPIO #1 3.3V|
-| GND | GPIO #6 GND |
-| SCL | GPIO #2 SCL | 
-| SDA | GPIO #3 SDA |
+|-------------------------------------------|------------------|
+| VCC + 3.3V                                | GPIO #1 3.3V     |
+| GND                                       | GPIO #6 GND      |
+| SCL                                       | GPIO #2 SCL      | 
+| SDA                                       | GPIO #3 SDA      |
  
 
