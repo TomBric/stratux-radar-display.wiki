@@ -67,7 +67,8 @@ Everything you need for a full stratux installation in your airplane.
       | VCC + 5V  | PIN #2 or Pin #4 at GPIO |
       | GND | PIN #6 at GPIO  |
 
-      - Connecting the GY-91 Gyro Sensor and Barometric Sensor: Solder the cables on to the GY-91. On the Pi you either have to solder cables to the GPIO pin or the better choice is to connect via crimping of "Dupont" connectors to the GPIO pins 
+     - Connecting the GY-91 Gyro Sensor and Barometric Sensor: Solder the cables on to the GY-91. On the Pi you either have to solder cables to the GPIO pin or the better choice is to connect via crimping of "Dupont" connectors to the GPIO pins 
+
       | Connection on GY-91| Connection Point on Pi 3 | 
       | ------------- | ------------- |
       | VCC +3.3 V  | PIN #1 at GPIO |
