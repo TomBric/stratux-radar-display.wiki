@@ -5,7 +5,7 @@ But using this installation method you can install it in a 57 mm = 2 1/4 inch in
 
 | ALL-IN-ONE                                                                                               |                                                                                                          |                                                                                                    |
 |----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/1.54-front1.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/1.54-backside1.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/1.54-front-ahrs.jpg) |
+| ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/1.54-front2.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/1.54-backside1.jpg) | ![](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/1.54-front-ahrs.jpg) |
 
 ## List of materials
 - Everything you need for a stratux with OGN transmit capabilities, see here [on the main stratux page](https://github.com/b3nn0/stratux/wiki/Build-example-3:-Include-transmission-capabilities,-so-others-can-see-you-as-well)
