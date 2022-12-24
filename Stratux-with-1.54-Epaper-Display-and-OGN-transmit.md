@@ -33,10 +33,11 @@ But using this installation method you can install it in a 57 mm = 2 1/4 inch in
 - STL-File (for direct printing) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/57-front.stl)
 
 ## Hints for building
-- First 3D print the front, consisting of 2 parts. Install the display from the back in the inner part with small screws 2x4 mm
+- First 3D print the front, consisting of 2 parts. 
 - Print the backside of the case.
 - Install and solder cable to the 3 micro-switches in the front.
 - Install the sd card extender in the front and fix it from the back with hot-glue
+- Install the display from the back, put the front part in place and fix everything with small M3 screws
 
 - Cut the aluminum case consisting of
   - part 1 "main": cut (61+64+61)mm x 160mm from aluminum 0.5 mm. Bend 2 times at 64mm.
