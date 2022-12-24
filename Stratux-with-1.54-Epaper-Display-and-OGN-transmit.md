@@ -29,8 +29,8 @@ But using this installation method you can install it in a 57 mm = 2 1/4 inch in
 - small M3 screws for the 3d printed front
 
 ## 3D print files
-- OpenScad (if you want to modify something) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/57-front.scad)
-- STL-File (for direct printing) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/57-front.stl)
+- OpenScad (if you want to modify something) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/57-front%20Epaper1.54.scad)
+- STL-File (for direct printing) [source](https://github.com/TomBric/stratux-radar-display/blob/main/.github/3D%20Files/57-front%20Epaper1.54.stl)
 
 ## Hints for building
 - First 3D print the front, consisting of 2 parts. 
