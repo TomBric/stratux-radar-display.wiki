@@ -30,21 +30,19 @@ Find below some short instructions how to achieve this:
 
 Remark: This converter and procedure can also be used to provide a GPS source to ADSB-out capable transponders
 
+## Configuring ICfly_AHRSII
+- power on ICfly 
+- connect to the "ICfly_AHRSII" wifi using wifi password "12345678"
+- in your browser go to 192.168.42.1 and configure Serial1 to 38400 Baud and "Read Data for WLAN"
+
+## Connecting converter and ICFly via serial interface
+- connect converter connection 232T to RX1 at ICFly (PIN 7)
+- connect converter connection GND to ICFly GND (PIN 4)
 
 
-3. ICflyAHRS Serial1 Configuration programmieren auf
-    38400 Baud und "Read Data for WLAN"
-    (dazu ICFly_AHRSII WLAN auswählen mit PIN 12345678), dann im Browser 192.168.42.1)
-
-4. Am Adapater   RX232T  verbinden auf  RX1 beim ICFly  (pin 4)
-                 GND verbinden auf GND beim ICFly (pin 7)
-
-Dann sollte alles übertragen werden über die 192.168.42.1
-
-Einstellungen Skydemon:
--> Geräte von Drittanbietern:  FLARM Devices -> FLARM with Air Connect und Air Connect Key 9999
-Dann "fliegen" und Flarm Device auswählen
-
+## If you want to use ICFly output for Skydemon
+- select: 3rd party devices -> Flarm Devices -> Flarm with Air Connect and Air Connect Key 9999
+- when selecting "Flying" use "FLARM Device"
 
 
  
