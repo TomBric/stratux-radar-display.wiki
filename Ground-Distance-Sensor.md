@@ -5,8 +5,8 @@ The sensor is then connected via 4 small cables to the stratux or stratux displa
 
 When stratux is powered up the ground distance is measured. The display assumes airborne when this distance is more than 20 cm higher.
 These are the current technical settings (can be changed in grounddistance.py):
-* airborne: distance > initial distance + 20 cm
-* landed after flight:  distance < initial distance + 7,5 cm
+* airborne: distance > initial distance + 30 cm
+* landed after flight:  distance < initial distance + 10 cm
 * distance measurements per second:  50 times
 * speed before start or after landing, when calculation of landing distance is done:  3 kts   
 
