@@ -1,3 +1,6 @@
+**Remark:   Real life testing results showed that this laser based sensor is not working properly under real flight conditions at the airplane. When there is strong sunlight (which is often the case flying VFR ...) the measurements are oscillating, thus resulting in wrong measurements. I am working on testing other sensors based on ultrasonic technology. I will update software and readme accordingly as soon as a first version is working.**
+
+
 VL53L1X is tme-of-flight distance sensor which can measure distances up to 4 meters. Using this sensor with stratux enables the instrument to detect, whether the plane is still on the ground or not. This can then be used to calculate take-off or landing distances as well as the required distance for 50 ft obstacles. Of course the measurements are only accurate with a good GPS or barometric source, but this is typically available in stratux.
 
 The sensor needs to be installed with direct visibility towards ground. Best position is near the main gear or at the bottom of the fuselage. 
