@@ -15,7 +15,7 @@ But using this installation method you can install it in a 57 mm = 2 1/4 inch in
   - GY 91 sensor (BMP280, MPU 9250), [amazon](https://www.amazon.de/gp/product/B072M7S5NP/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
   - Short USB cable, many types, e.g. [amazon](https://www.amazon.de/gp/product/B00ECJAFLE/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)
 - Step-Down power converter to connect to 12 or 24 v:    LM2596   (lots of suppliers), [ebay](https://www.ebay.de/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313&_nkw=LM2596&_sacat=0)
-- 1.54 epaper display, [waveshare](https://www.waveshare.com/wiki/1.5inch_RGB_OLED_Module), e.g. supplied by [welectron](https://www.welectron.com/Waveshare-14747-15inch-RGB-OLED-Module)
+- 1.54 epaper display, [waveshare](https://www.waveshare.com/1.54inch-e-paper-module.htm), e.g. supplied by [welectron](https://www.welectron.com/Waveshare-12955-154inch-e-Paper-Module)
 - SD card extender to be able to access the SD from the front, e.g. supplied by [reichelt](https://www.reichelt.de/de/de/raspberry-pi-microsd-verlaengerung-flexibel-15cm-rpi-msd-fl15-p223611.html?PROVID=2788&gclid=EAIaIQobChMIrLqtu_m69AIVV5BoCR174QwlEAQYBCABEgKnVvD_BwE&&r=1)
 - Aluminum sheets 0.5 mm thick for the case and a small part Aluminum sheet 1.0 mm for the back of the case. The case has dimension 64 x 64 x 150 mm (There is no need for aircraft grade aluminum, simple AlMg3 works good and is easier to bend)
 - 3D printed front. I suggest ASA material, e.g. [3Djake](https://www.3djake.de/3djake/asa-schwarz)
