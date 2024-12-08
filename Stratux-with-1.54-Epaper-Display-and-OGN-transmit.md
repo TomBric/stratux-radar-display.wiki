@@ -46,7 +46,7 @@ But using this installation method you can install it in a 57 mm = 2 1/4 inch in
 - Install M4 rivnuts in the front for the fixing screws of the instrument panel.
 
 - Install the T-beam on the left side of the case with 5 mm brass holders. Connect the antenna and gps via an ipx-sma cable.
-- Install the LM2596 step down converter also on the left with 5 mm brass holders.
+- Adjust the XL4015 step down converter to output a voltage of 5.08 Volts. Install the XL4015 step down converter on the left with 5 mm brass holders.
 
 - Install the fan on the right side using the noise dampeners. Cut opening holes to get enough air out on the right side.
 - Install the raspberry pi 3B or 4 via at least 20 mm long brass holders on the right, just on top of the fan.
