@@ -1,4 +1,4 @@
-### Standard installation on a standard stratux device (for stratux versions eu027 or newer!)
+### Standard installation combined with stratux
    stratux-radar-display can run directly on your stratux device. You can find an example of a case with everything installed in the [wiki](https://github.com/TomBric/stratux-radar-display/wiki/All-in-one-aluminum-case-(Stratux-with-oled-display)). Connect the displays to the GPIO pins of the Stratux. 
    This installation is for standard users and does not require special knowledge. I To install the software perform the following steps:
    
