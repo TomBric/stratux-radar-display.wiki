@@ -1,4 +1,4 @@
-# Wiring the OLED 1.5 inch display
+### Wiring the OLED 1.5 inch display
  
 | Connection  | PIN# on Raspberry  | Cable color |
 |:-----------:|:------------------:|:-----------:|
@@ -11,7 +11,7 @@
 | RST | 22 | white |
 
 
-# Wiring the Epaper 3.7 inch or the 1.54 inch display 
+### Wiring the Epaper 3.7 inch or the 1.54 inch display 
  
 | Connection  | PIN# on Raspberry  | Remark | 
 |:-----------:|:------------------:|:-----:|
