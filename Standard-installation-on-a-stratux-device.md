@@ -6,7 +6,9 @@
    2. If not yet available on your PC, install [Rasbperry Pi Imager](https://www.raspberrypi.com/software/) from the rasbperry foundation.
    3. Start Pi Imager and select OS "Use Custom" (the last OS option), see screenshot
 
-![image](https://github.com/user-attachments/assets/6cb81b6d-19a9-4867-a02a-98ecf0b85733). The select the downloaded "stratux-eu***-with-radar.img.zip"
+![image](https://github.com/user-attachments/assets/6cb81b6d-19a9-4867-a02a-98ecf0b85733). 
+
+Then select the downloaded "stratux-eu***-with-radar.img.zip"
 
 4. Insert a SD card in your PC and the press "Continue". When being asked to use OS options, select "NO" ! The image is now installed on the SD card.
 5. Insert the SD card into your stratux device and let it boot. After the stratux has booted, connect your device (PC, tablet or mobile) to the "stratux" wifi network 
