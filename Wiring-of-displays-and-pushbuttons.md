@@ -35,4 +35,14 @@ To do that please modify in /home/pi/stratux-radar-display/main/displays/Epaper_
    # RST_PIN         = 17    # if directly as hat
    RST_PIN = 23  # for cable mounted in stratux on different GPIO 23, which is PIN 16
 ```
+### Wiring of the pushbuttons for the user interface
+ 
+| Pushbutton  | PIN# on Raspberry  |
+|:-----------:|:------------------:|
+| Left | 37 |
+| Middle | 38 | 
+| Right | 40 | 
+
+All pushbuttons are used as pull down. Connect the other side of all buttons to GND (PIN39).
+   
 
