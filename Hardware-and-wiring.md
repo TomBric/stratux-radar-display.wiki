@@ -29,6 +29,11 @@ So connect it to PIN#1 on the Raspberry GPIO.
 
 Remark: If you have a barometric sensor or ahrs connected you may have conflict with GPIO Pin 11. 
 You can also use PIN 16 (GPIO 23) for the RST line.
+To do that please modify in /home/pi/stratux-radar-display/main/displays/Epaper_3in7/epdconfig.py line 38/39:
+```
+   # RST_PIN         = 17    # if directly as hat
+   RST_PIN = 23  # for cable mounted in stratux on different GPIO 23, which is PIN 16
+```
 
 ## Option 2: epaper display 1.54 inch
 
