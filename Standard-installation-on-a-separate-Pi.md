@@ -17,7 +17,7 @@
             - opening http://192.168.10.1 in your browser
    5. Select the "Logs" tab, and open the "stratux.log"  
      ![image](https://github.com/user-attachments/assets/2da1884e-6800-46f0-8677-bce797190626)
-   6. Go to the end of the stratux.log and look for "client connected 192.168.10.xx:4000 (radar)". xx is the actual IP, probably 20 or 23. 
+   6. Go to the end of the stratux.log and look for "client connected 192.168.10.xx:4000 (radar)". xx is the last byte of the actual IP, probably 20 or 23. 
    7. Open http://192.168.10.xx:81 in your browser. Please do not forget to add the ":81". This is the port where to config interface is operating 10 minutes after reboot.
    8. You now can configure the display according to your needs.
        - select the display that you are using
