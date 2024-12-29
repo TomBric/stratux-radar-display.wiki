@@ -21,7 +21,7 @@
      
     ![image](https://github.com/user-attachments/assets/e66619db-1745-4926-a399-ded91922585e)
 
-   7. Open http://192.168.10.xx:81 in your browser. Please do not forget to add the ":81". This is the port where to config interface is operating 10 minutes after reboot.
+   7. Open http://192.168.10.xx in your browser. This is the port where to config interface is operating 10 minutes after reboot.
    8. You now can configure the display according to your needs.
        - select the display that you are using
        - optionally: select the modes you would like to see on the display
