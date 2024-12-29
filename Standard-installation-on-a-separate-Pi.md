@@ -27,7 +27,6 @@
        - optionally: select the modes you would like to see on the display
        - optionally: select the additional devices or functions you would like to have
 
-   ![Screenshot 2024-12-23 182240](https://github.com/user-attachments/assets/0810e530-ba83-4d67-8286-aff62cd88f26)
 
    9. Press "Save and reboot" at the bottom of the page and you are done!
 
