@@ -1,14 +1,18 @@
   1. Download the image under Releases/Assets to your local computer. Standard image is stratux-display-webconfig. If you are using an old Pi Zero1 you have to use to v32-stratux-display-webconfig image.
    2. Flash the image using Raspberry Pi Imager to your SD card (32 GB cards recommended). Use Pi imager with the following settings:
          - Operating system to select: "Use Custom"
-         - ![image](https://github.com/user-attachments/assets/d1e2e4ed-836e-434e-a1a0-dbf7b5dd5d19)
+
+         <img src="https://github.com/user-attachments/assets/d1e2e4ed-836e-434e-a1a0-dbf7b5dd5d19" width="400" aspect-ratio="auto">
+
          - Settings:     
            - set a hostname (e.g. radar.local)
            - set a username and password (e.g. "pi" and "raspberry" or whatever you can remember)
            - set Wifi: "stratux" and leave the password empty
            - set language options to your preferences
            - optional: activate ssh, if you want to login later
-           - ![image](https://github.com/user-attachments/assets/3a6191c7-847b-45ff-8633-28fb1d241427)
+         
+           <img src="https://github.com/user-attachments/assets/3a6191c7-847b-45ff-8633-28fb1d241427" width="300" aspect-ratio="auto">
+
 
 
    3. Insert the SD into your raspberry and let it boot. Since the display is not yet configured, there will be no reaction visible on the display.
@@ -16,11 +20,13 @@
             - selecting wifi of your stratux (default is "stratux" with no password)
             - opening http://192.168.10.1 in your browser
    5. Select the "Logs" tab, and open the "stratux.log"  
-     ![image](https://github.com/user-attachments/assets/2da1884e-6800-46f0-8677-bce797190626)
-   6. Go to the end of the stratux.log and look for "client connected 192.168.10.xx:4000 (radar)". xx is the last byte of the actual IP, probably 20 or 23. 
-     
-    ![image](https://github.com/user-attachments/assets/e66619db-1745-4926-a399-ded91922585e)
 
+      <img src="https://github.com/user-attachments/assets/2da1884e-6800-46f0-8677-bce797190626" width="600" aspect-ratio="auto">
+     
+   6. Go to the end of the stratux.log and look for "client connected 192.168.10.xx:4000 (radar)". xx is the last byte of the actual IP, probably 20 or 23 
+  
+        <img src="https://github.com/user-attachments/assets/e66619db-1745-4926-a399-ded91922585e" width="300" aspect-ratio="auto">
+    
    7. Open http://192.168.10.xx in your browser. This is the port where to config interface is operating 10 minutes after reboot.
    8. You now can configure the display according to your needs.
        - select the display that you are using
