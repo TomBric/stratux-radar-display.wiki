@@ -39,3 +39,5 @@
 The display should come up and display stratux-radar.
 You can reconfigure your modes and other settings later on with the webconfiguration interface several minutes after a reboot.
 
+![image](https://github.com/user-attachments/assets/95c115af-6c0b-4d79-8666-7b3c8e4e7bdc)
+![image](https://github.com/user-attachments/assets/add13036-fcba-459d-aa54-d8b1990c4351)
