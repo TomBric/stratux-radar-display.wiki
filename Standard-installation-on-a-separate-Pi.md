@@ -28,7 +28,7 @@
         <img src="https://github.com/user-attachments/assets/e66619db-1745-4926-a399-ded91922585e" width="300" aspect-ratio="auto">
     
    7. Open http://192.168.10.xx in your browser. This is the port where to config interface is operating 10 minutes after reboot.
-   8. You now can configure the display according to your needs.
+   8. You now can configure the display according to your needs (see screenshot below).
        - select the display that you are using
        - optionally: select the modes you would like to see on the display
        - optionally: select the additional devices or functions you would like to have
