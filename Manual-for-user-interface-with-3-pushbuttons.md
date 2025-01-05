@@ -1,4 +1,4 @@
-# Manual of stratux-radar-display (user interface with 3 pushbuttons) 
+
 ### In all screen modes:
    - middle button (>1 sec): switch to next mode (radar -> timer -> ahrs -> gmeter -> compass -> vertical speed -> display status -> stratux statux -> flight logs -> radar)
    - left button (>1 sec): start shutdown, press any other button to cancel shutdown
