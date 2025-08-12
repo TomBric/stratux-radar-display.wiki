@@ -6,7 +6,7 @@
 
          - Settings:     
            - set a hostname (e.g. radar.local)
-           - set a username and password (e.g. "pi" and "raspberry" or whatever you can remember)
+           - set pi as username and choose a password (e.g."raspberry" or whatever you can remember)
            - set Wifi: "stratux" and leave the password empty
            - set language options to your preferences
            - optional: activate ssh, if you want to login later
