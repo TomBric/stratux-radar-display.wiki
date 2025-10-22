@@ -1,8 +1,8 @@
 To support measurements of starting and landing distances, the radar display can be equipped with a groundsensor. I am using an Lidar ground sensor, which is capable of measuring up to 12 m distance. After first strarting with a cheap lidar sensor, then experimenting with an ultrasonic sensor, the best solution is now a more powerful and expensive sensor.
 
 The following sensors are supported:  
-* Benewake TFMini Plus Lidar Sensor,  e.g. available here: [Amazon](https://www.amazon.de/dp/B0C9J1H1W9psc=1&ref_=cm_sw_r_cp_ud_ct_R1WGFTEWN1JPXS80ACJH) 
-* Benewake TF02-Pro Lidar Sensor, e.g. available here: [Amazon](https://www.amazon.de/dp/B0C9JJSPLN?psc=1&ref_=cm_sw_r_cp_ud_ct_SWNPAX7VPNSEKC29MNA8)
+* Benewake TFMini Plus Lidar Sensor,  UART version, various suppliers 
+* Benewake TF02-Pro Lidar Sensor, UART version, e.g. available here: [Amazon](https://www.amazon.de/dp/B0C9JJSPLN?psc=1&ref_=cm_sw_r_cp_ud_ct_SWNPAX7VPNSEKC29MNA8)
 
 
 Using this sensor with stratux enables the instrument to detect, whether the plane is still on the ground or not. This can then be used to calculate take-off or landing distances as well as the required distance for 50 ft obstacles. Of course the measurements are only accurate with a good GPS or barometric source, but this is typically available in stratux.
@@ -28,12 +28,12 @@ In my taildragger installation of the sensor is in the crossing of the gear legs
 | ![GroundSensor](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/Sensor2.jpg) | ![GroundSensor](https://github.com/TomBric/stratux-radar-display/blob/main/.github/images/Sensor1.jpg) |
 
 # Sensor connections to Raspberry:
-| Connection point at ground sensor         | Pin number on Pi |
-|-------------------------------------------|------------------|
-| VCC +5.0V                                 | GPIO #2 5V     |
-| GND                                       | GPIO #6 GND      |
-| TX                                        | GPIO #10 RX      | 
-| RX                                        | do not connect   |
+| Connection at ground sensor      | connector     |  Pin number on Pi |
+|--------------------------------|---------------|-------------------|
+| VCC +5.0V                   | Pin 1 - red   | GPIO #2 5V     |
+| GND                       | Pin 4 - black | GPIO #6 GND     |
+| TX                       | Pin 3 - green | GPIO #10 RX     | 
+| RX                       | Pin 2 - white | do not connect   |
 
  
 
