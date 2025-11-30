@@ -75,3 +75,20 @@ So connect it to PIN#1 on the Raspberry GPIO.
 | CS/CE0 | 24 | orange |
 | DC | 18 | green |
 | RST | 22 | white |
+## Option 4: ST7789V controller based displays
+
+### Required parts: 
+- e.g. LCD-Display: Waveshare 17344, 240x320, 2 inch IPS screen display module
+
+### Wiring of the  ST7789 based displays
+ 
+| Connection  | PIN# on Raspberry  |
+|:-----------:|:------------------:|
+| VCC | 17 | 
+| GND | 20 | |
+| DIN/MOSI | 19 |
+| CLK/SCK | 23| 
+| CS/CE0 | 24 |
+| DC | 18 | 
+| RST | 22 | 
+| BL | do not connect |
