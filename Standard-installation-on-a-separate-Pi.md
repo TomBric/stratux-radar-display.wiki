@@ -1,5 +1,5 @@
   1. Download the image under Releases/Assets to your local computer. Standard image is stratux-display-webconfig. If you are using an old Pi Zero1 you have to use to v32-stratux-display-webconfig image.
-   2. Flash the image using Raspberry Pi Imager to your SD card (32 GB cards recommended). Use Pi imager with the following settings:
+   2. Flash the image using Raspberry Pi Imager to your SD card (32 GB cards recommended). **Remark**: _Use Pi Imager version 1.9.6, since this version enables to set custom settings._ Use Pi Imager with the following settings:
          - Operating system to select: "Use Custom"
 
          <img src="https://github.com/user-attachments/assets/d1e2e4ed-836e-434e-a1a0-dbf7b5dd5d19" width="400" aspect-ratio="auto">
