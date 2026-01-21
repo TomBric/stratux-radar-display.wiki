@@ -4,6 +4,18 @@
    The following link gives some good hints, which USB sound card can be used and it also shows how to solder it to the Pi Zero, if you do not want an adapter or space is an issue (https://www.raspberrypi-spy.co.uk/2019/06/using-a-usb-audio-device-with-the-raspberry-pi/).
    
    If you are using a Pi3B or Pi4 for the radar-display you can use the builtin audio jack. To enable this, you have to specify "-mx PCM" (select mixer PCM) in stratux_radar.sh along with the option "-y 100" (for sound volume). If you are running the radar-display on the same Pi together with stratux this is currently not supported, since there are software conflicts.
+
+#### Sound Output Level
+Sound output of the audio jack as well as of the sound card described above has an output level for headphones. This is a level typically around 4 Vpp (Volts peak to peak). Check the documentation of your intercom/radio to find out the requested level for the external audio. Often the level requires an input of 1 Vpp. So you could set the output sound volume low, but this will not reduce the noise. 
+My recommendation is to use a 10k Ohms multi-turn adjustable potentiometer as a voltage divider (see picture). 
+* Connect the left connection of the potentiometer to the sound output
+* Connect the middle connection to your intercom/radio input
+* Connect the right connection to GND.
+
+<img width="200" height="200" alt="Spindelpoti" src="https://github.com/user-attachments/assets/f4b95929-7f88-4e64-aedc-94d43cc47764" />
+
+Now adjust the potentiometer so that the left to middle resistance is around 8 kOhms, the middle to right resistance around 2 kOhms. By this the output level is reduced with simple means. 
+
    
 ### Bluetooth devices
    
