@@ -5,8 +5,8 @@ Installation is only for expert users! To install the software perform the follo
    
    2. Using Raspberry Pi Imager flash a "PiOS Lite" operating system on an SD card (32 GB cards recommended). 
       * Use "Raspberry PiOS Lite (64 bit)". You can find it under "Raspberry PiOS Other" tab.
-      * For Pi Zero 1 use "Raspberry PiOS (32bit)"
-      * For settings: set the network to "stratux" and no password. Also enable ssh in settings with the user pi and set a password ("raspberry") if you like).
+      * For Pi Zero 1 and 2 use "Raspberry PiOS (32bit)"
+      * For settings: set the network to "Open Network" and "stratux". Also enable ssh in settings with the user pi and set a password ("raspberry") if you like).
 
    3. Startup your Stratux and boot your new raspberry for the display. Connect your PC/workstation to the standard "stratux" wifi network and figure out the IP-address of your display-raspberry, e.g. by using "arp -a".
    4. From your workstation open a remote shell on the display-raspberry with the ip adress from step 3: ssh pi@192.168.x.x. Password is the same that you set in step 2. Insert the following command lines into the bash shell:
