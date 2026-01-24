@@ -8,13 +8,12 @@
     https://raw.githubusercontent.com/TomBric/stratux-radar-display/main/pi-imager/repo.json
     ```
 3. Now select the pi hardware you want to flash. Pi Imager will give present the applicable images. 
-   Continue and then use the following settings
-         - Settings:     
-           - set a hostname e.g. "radar" and set a applicable localisation
-           - set pi as username and choose a password (e.g."raspberry" or whatever you can remember). Keeping pi as user is required!
-           - customiye Wifi: select "OPEN NETWORK", enter "stratux"
-           - optional: enable ssh, if you want to login later
-   You can also configure an secure network. In this case make sure you configure this as well in your stratux settings.
+   Continue and then use the following settings  
+           - set a hostname e.g. "radar" and set an applicable localisation  
+           - set pi as username and choose a password (e.g."raspberry" or whatever you can remember). Keeping pi as user is required!  
+           - customize Wifi: select "OPEN NETWORK", enter "stratux"  
+           - optional: enable ssh, if you want to login later  
+   You can also configure a secure network. In this case make sure you configure this as well in your stratux settings.
 
    Write the image to the card.
         
