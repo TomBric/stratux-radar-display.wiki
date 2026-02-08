@@ -35,5 +35,9 @@ In my taildragger installation of the sensor is in the crossing of the gear legs
 | TX                       | Pin 3 - green | GPIO #10 RX     | 
 | RX                       | Pin 2 - white | do not connect   |
 
- 
+## Expert option for installation on Pi4
+For experts and if you install the display with the groundsensor directly on stratux on a Pi4 there is another connectivity option available.
+Pi4 has additional UART ports. So you can also connect the TX connection of the sensor to PIN #33 on the Pi4. 
+You additionally have to modify kernel options in /boot/firmware/config.txt: replace _enable_uart=1_ by _dtoverlay=uart5_.
 
+By this kernel option UART5 is enabled. It leaves the bluetooth functions of stratux untouched and you may use the BLE interface on stratux. On a Pi3B this does not work.
