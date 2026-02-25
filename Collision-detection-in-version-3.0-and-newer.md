@@ -40,11 +40,11 @@ Both horizontal AND vertical conditions must be met for each threat level. The s
 
 ### 6. Visualization
 Depending on the threat level, aircraft will be display in different colors, e.g for the OLED 1.5:
-- **RA**: Red, thick outline
-- **TA**: Orange, medium outline  
-- **Collision**: Yellow, medium outline
+- **RA**: Red
+- **TA**: Yellow  
+- **Collision**: Black
 - **No Collision**: Green, thin outline
-- **Unclear**: Gray, thin outline
+- **Unclear**: Hollow, thin outline
 
 ### 6. Audio indication
 Depending on the threat level, aircraft will be spoken with different attributes. Some examples:
