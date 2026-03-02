@@ -1,7 +1,7 @@
 1. For preparing an Micro SD for your pi, download raspberry pi imager from raspberry.com ([download link](https://www.raspberrypi.com/software/)). Make sure to have Pi Imager version 2.0 or newer.
 2. Configure Pi imager by specifying "App Options" and then "Custom URL".  
 
-    <img width="400" aspect-ratio="auto" alt="App options - custom url" src="https://github.com/user-attachments/assets/7cea159a-69f0-458c-8848-af3085c8da12">
+    <img width="400" aspect-ratio="auto" alt="App options - Image Repository -  custom url" src="https://github.com/user-attachments/assets/7cea159a-69f0-458c-8848-af3085c8da12">
 
     Use the following URL (make sure you add no additional characters by copy and paste) and push "APPLY & RESTART"
     ```
