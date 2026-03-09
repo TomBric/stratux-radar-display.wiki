@@ -2,7 +2,7 @@
    stratux-radar-display can run directly on your stratux device. You can find an example of a case with everything installed in the [wiki](https://github.com/TomBric/stratux-radar-display/wiki/All-in-one-aluminum-case-(Stratux-with-oled-display)). Connect the displays to the GPIO pins of the Stratux. 
    This installation is for standard users and does not require special knowledge. I To install the software perform the following steps:
 
-1. For preparing an Micro SD for your pi, download raspberry pi imager from raspberry.com ([download link](https://www.raspberrypi.com/software/))
+1. For preparing an Micro SD for your pi, download raspberry pi imager from raspberry.com ([download link](https://www.raspberrypi.com/software/)). Make sure to have Pi Imager version 2.0 or newer.
 2. Configure Pi imager by specifying "App Options" and then "Custom URL".  
 
     <img width="400" aspect-ratio="auto" alt="App options - custom url" src="https://github.com/user-attachments/assets/7cea159a-69f0-458c-8848-af3085c8da12">
