@@ -49,12 +49,12 @@ Depending on the threat level, aircraft will be display in different colors, e.g
 ### 6. Audio indication
 Depending on the threat level, aircraft will be spoken with different attributes. Some examples:
 - **RA**: "Alarm, traffic 10 o'clock, +200 feet"
-- **TA**: "Advisory: traffic 10 o'clock, -600 feet"
-- **Collision**: "Info: traffic 10 o'clock, +400 feet"
+- **TA**: "Advise: traffic 10 o'clock, -600 feet"
+- **Collision**: "traffic 10 o'clock, +400 feet"
 - **No Collision**: no audio output
 - **Unclear**: "traffic 10 o'clock, +600 feet"
 
-Basically less audio output will be spoken, all traffic without a collision risk will not be spoken (altough it is displayed).
+Basically less audio output will be spoken, all traffic without a collision risk will not be spoken (altough it is displayed). For every threat level a timeout is defined after which (if the threat persists) the audio is repeated for this aircraft. Timeout for RA is 10 seconds, TA timeout is 30 seconds, collision traffic 60 seconds, unclear 30 seconds.
 
 ## Limitations
 
