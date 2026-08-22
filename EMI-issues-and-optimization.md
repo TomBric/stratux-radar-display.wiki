@@ -8,5 +8,7 @@ The following measures helped to reduce the EMI disturbance to a minimum:
 * twist all power/GND cables to the device
 
 My experience is that some XL4015 based step down converters create a lot of EMI noise, others did not. My suggestion is to use 
-* D42V55F5 - step-down converter - 5V 6A - Pololu 5571  
+
+* **D42V55F5 - step-down converter - 5V 6A - Pololu 5571**
+ 
 instead. This converter is LM5149 based and produces less EMI noise.
