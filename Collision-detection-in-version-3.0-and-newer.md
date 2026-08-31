@@ -57,12 +57,12 @@ E.g. for epaper normal mode(we only have black and white):
 ### 6. Audio indication
 Depending on the threat level, aircraft will be spoken with different attributes. Some examples:
 - **RA**: "Alarm, traffic 10 o'clock, +200 feet"
-- **TA**: "Advise: traffic 10 o'clock, -600 feet"
-- **Collision**: "traffic 10 o'clock, +400 feet"
-- **No Collision**: no audio output. If no aircraft in collision mode is left audio "Clear of conflict" will be announced
-- **Unclear**: "traffic 10 o'clock, +600 feet"
+- **TA**: "Traffic 10 o'clock, -600 feet"
+- **Collision**: no audio output. If no aircraft in TA or RA mode is left audio "Clear of conflict" will be announced
+- **No Collision**: no audio output. If no aircraft in TA or RA mode is left audio "Clear of conflict" will be announced
+- **Unclear**: no audio output
 
-Basically less audio output will be spoken compared version 2. All traffic without a collision risk will not be spoken (altough it is displayed). For every threat level a timeout is defined after which (if the threat persists) the audio is repeated for this aircraft. Timeout for RA is 10 seconds, TA timeout is 30 seconds, collision traffic 60 seconds, unclear 30 seconds.
+Basically less audio output will be spoken compared version 2. All traffic without a collision risk will not be spoken (altough it is displayed). For every threat level a timeout is defined after which (if the threat persists) the audio is repeated for this aircraft. Timeout for RA is 10 seconds, TA timeout is 30 seconds.
 Audio outputs are spoken maximum 3 times, if an aircraft stays in the same or lower collision class. This prevents continuous outputs if flying in formation.
 ## Limitations
 
