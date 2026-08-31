@@ -29,8 +29,8 @@ Multi-level thresholds determine threat levels:
 
 | Priority | Condition | Time | Distance | Altitude |
 |----------|-----------|--------|----------|----------|
-| **RA (1)** | Resolution Advisory | ≤ 25s | ≤ 0.2 NM | ≤ 600 ft |
-| **TA (2)** | Traffic Advisory | ≤ 40s | ≤ 0.3 NM | ≤ 1000 ft |
+| **RA (1)** | Resolution Advisory | ≤ 15s | ≤ 0.1 NM | ≤ 300 ft |
+| **TA (2)** | Traffic Advisory | ≤ 30s | ≤ 0.3 NM | ≤ 500 ft |
 | **Collision (3)** | Potential Collision | ≤ 180s | ≤ 1.5 NM | ≤ 2000 ft |
 | **No Collision (4)** | No Threat | - | - | - |
 | **Unclear (0)** | Incomplete Data | - | - | - |
@@ -63,7 +63,7 @@ Depending on the threat level, aircraft will be spoken with different attributes
 - **Unclear**: "traffic 10 o'clock, +600 feet"
 
 Basically less audio output will be spoken compared version 2. All traffic without a collision risk will not be spoken (altough it is displayed). For every threat level a timeout is defined after which (if the threat persists) the audio is repeated for this aircraft. Timeout for RA is 10 seconds, TA timeout is 30 seconds, collision traffic 60 seconds, unclear 30 seconds.
-
+Audio outputs are spoken maximum 3 times, if an aircraft stays in the same or lower collision class. This prevents continuous outputs if flying in formation.
 ## Limitations
 
 - Assumes straight-line motion (no maneuver prediction), updated aircraft information (what ADSB-out typically does every second) will be taken into account
