@@ -11,7 +11,7 @@
    Continue and then use the following settings  
            - set a hostname e.g. "radar" and set an applicable localisation  
            - set pi as username and choose a password (e.g."raspberry" or whatever you can remember). Keeping pi as user is required!  
-           - customize Wifi: select "OPEN NETWORK", enter "stratux"  
+           - customize Wifi: select "OPEN NETWORK", enter "Stratux" if you use a stratux version 2.0 or newer, for older versions use "stratux"
            - optional: enable ssh, if you want to login later  
    You can also configure a secure network. In this case make sure you configure this as well in your stratux settings.
 
